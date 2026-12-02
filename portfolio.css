@@ -1251,10 +1251,32 @@ h2.font-orbitron.font-black.text-4xl.md\:text-5xl.text-white.tracking-tight.lead
 
 }
 
+/*  */
 
 
 
+.contact-box p a {
+    background: unset !important;
+    color: #ffffffbf !important;
+    margin: 0px;
+padding: 0px;
+}
 
+
+
+.contact-box p  {
+    display: flex;
+    gap: 7px;
+    align-items: center;
+    
+
+}
+
+
+.contact-box p  {
+
+padding: 0px;
+}
 
 
 
